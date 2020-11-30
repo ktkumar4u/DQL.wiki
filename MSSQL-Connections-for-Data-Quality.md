@@ -10,5 +10,4 @@ By clicking SQL, user will configure SQL connection for the  SQL connection such
 Window Authentication  and then  SQL Server Authentication, Database Name, Username, Server, Port, Password as shown below. 
 
 
-![Configure_SQL_Connection.JPG](https://github.com/ktkumar4u/DQL/blob/main/Configure_SQL_Connection.JPG)
 
