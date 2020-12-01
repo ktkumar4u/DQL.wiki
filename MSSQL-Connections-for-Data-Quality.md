@@ -121,6 +121,7 @@ Users can add rules to assess the data quality of a field and they allow users t
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-19%20rules%201.%20JPG.png
 # 
 By clicking the grid view icon at the right corner and Rules user will the find the below screen.
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-20%20rules%202.%20JPG.png
 ## Curate
 * Basic which refers to the simple rules that may involve formatting, normalization for data preparation. User can select the Basic rules by clicking the + icon such as Remove White Space Upper Case Conversion Date Curation SSN Curation Address Curation Driver License Curation Remove Escape Characters Remove Special Characters Zipcode Curation Remove Repeating Words Remove Stop Words Email Address Curation Integer Curation Diacritics Conversion Length Curation Phone Number Curation FirstName Curation Last Name Curation Location Curation.
 # 
