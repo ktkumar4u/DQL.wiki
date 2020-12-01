@@ -158,6 +158,7 @@ It provides a percentage count for the valid and invalid patterns like, with spe
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-30%20PATTERN%20.%20JPG.png 
 ### Rules
 It provides a clear status for the user about overall data and its statistics of the attributes with Description, Status, accepted count, unaccepted count, Total count, Accept percentage, and action for the rules.
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-31%20RULES.%20JPG.png
 ## Curate 
 user find the screen which shows the percentage of curation done to this Dataset.
 ## Execution Logs
