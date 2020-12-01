@@ -83,6 +83,7 @@ To start profiling manually click Start Profile at the right corner.
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-13%20start%20profile.%20JPG.png
 # Attribute
 Upon clicking the attribute ID user will find the screen showing all the attributes and data and bar graph evaluation in the respective attribute in a tabular column. 
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-14%20attribute%20.%20JPG.png
 # Properties
 * Property 
 * value
