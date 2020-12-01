@@ -3,6 +3,7 @@ https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20fig-1.JPG
 * Authentication Type 
 # 
 Window Authentication and SQL Server Authentication
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20fig-2.JPG
 * Database Name
 * Username
 * Server
