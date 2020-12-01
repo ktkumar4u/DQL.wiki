@@ -151,7 +151,7 @@ https://github.com/ktkumar4u/DQL/blob/main/23.jpg
 Shows preview of simple known values, patterns, behaviors that shall be learned over time by user interaction with various data assets. This shall be used internally by the platform to understand more about the unique data culture that shall be specific to the individual organizations. Not all learnings shall be shown here as some are inbuilt within the internal assets of the model. 
 * Accept shows User accepted valid values, patterns, behaviors, or asset definitions.
 * Define shows User rejected or negated valid values, patterns, behaviors, or asset definitions.
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-24%20LEANING%201.%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/24.jpg
 # 
 By clicking the grid view icon and learning at the right corner user will the find the screen with information in the tabular column.
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-25%20LEANING%202.%20JPG.png
