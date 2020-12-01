@@ -39,7 +39,7 @@ Time and date of creation and any modification (Profiling and Curating) done on 
 * User Terms where users can enter their terms.
 * Platform Use which defines the level of use in Data Platform. Validate means the source will be used only for checks while Append for Data Output and Report for consolidation of Data with other sources.
 # 
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-6%20overview%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/6.jpg
 By clicking Schedule Profile at the right corner user can schedule to Profile and Curate a dataset and upon clicking the Run Profile icon user can run the profile and Curate process manually, and by clicking Delete Dataset user can delete a dataset.
 # 
 https://github.com/ktkumar4u/DQL/blob/main/7777777777777.jpg
