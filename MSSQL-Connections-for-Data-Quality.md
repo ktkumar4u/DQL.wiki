@@ -37,6 +37,7 @@ Time and date of creation and any modification (Profiling and Curating) done on 
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-6%20overview%20JPG.png
 By clicking Schedule Profile at the right corner user can schedule to Profile and Curate a dataset and upon clicking the Run Profile icon user can run the profile and Curate process manually, and by clicking Delete Dataset user can delete a dataset.
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-7schedule%20profile.JPG
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-8%20run%20profile%20.JPG
 By clicking on 
 # Datasets 
 user will find the below screen which shows 
