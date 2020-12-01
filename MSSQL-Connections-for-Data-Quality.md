@@ -55,7 +55,7 @@ which include the options such as
 * Edit
 * Schedule 
 * Profile 
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-10%20DATASET.%20JPG.png
+
 ### 
 On clicking the icons at the right corner user can 
 * Search Dataset Name
@@ -69,13 +69,14 @@ Below to this user will find a Tabular Column listing
 * Data Type
 * Individual DQ Scores 
 * Impact Scores.
-### 
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-10%20DATASET.%20JPG.png
 ### DQ score 
 79.2% is the percentage score of the quality of the data after profiling and curating. 
 ### Impact score 
 24.7% is the percentage score of the data that has been profiled and curated.
 ### 
-To schedule profiling and curating click the Schedule icon at the right corner and set time, date, and month followed by clicking submit  
+To schedule profiling and curating click the Schedule icon at the right corner and set time, date, and month followed by clicking submit 
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-11%20schedule%20icon%20JPG.png 
 ### 
 To start profiling manually click Start Profile at the right corner.
 # Attribute
