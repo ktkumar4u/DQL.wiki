@@ -49,12 +49,13 @@ user will find the below screen which shows
 * Load Type
 * Total DQ Score
 * Impact Score 
-* Action
+* Actions
 ### 
 which include the options such as 
 * Edit
 * Schedule 
 * Profile 
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-10%20DATASET.%20JPG.png
 ### 
 On clicking the icons at the right corner user can 
 * Search Dataset Name
