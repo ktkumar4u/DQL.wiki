@@ -105,6 +105,7 @@ user will find the screen showing
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-15%20properties%201%20.%20JPG.png
 # 
 By clicking the grid view icon at the right corner user will the find the screen with information in a tabular column.
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-16%20properties%202%20.%20JPG.png
 ## Values
 * Pattern in which user can click + icon to write the expressions to create more flexible definitions for things like view filters, goals, segments, audiences, content groups, and channel groupings so as to use in profiling data quality like With Number and With Special Characters and it shows its count. 
 * Length in which user can specify the Minimum and Maximum length for Data Quality Profiling if not identified automatically by the platform.
