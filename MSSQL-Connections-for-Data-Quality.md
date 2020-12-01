@@ -149,6 +149,7 @@ https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-26%20TRENDING.%20JP
 ### Statistics, Quality statistics and Count statistics
 It shows the percentage count of the Null, Blank, Digits, Distinct, Infinite, Duplicate, Missing, Unique, Characters, White space, Special characters. There is a filter option so that users can view any attribute.
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-27%20STATISTICS%20D%26C.%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-28%20STATISTICS%20Q%26C.%20JPG.png
 ### Length statistics
 It provides the minimum, average and Maximum length of computed for the user with edit option and filter to access.
 ### Pattern
