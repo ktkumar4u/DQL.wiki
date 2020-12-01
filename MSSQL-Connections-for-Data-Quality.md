@@ -77,6 +77,7 @@ https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-10%20DATASET.%20JPG
 ### 
 To schedule profiling and curating click the Schedule icon at the right corner and set time, date, and month followed by clicking submit 
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-11%20schedule%20icon%20JPG.png 
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-12%20sp.%20JPG.png
 ### 
 To start profiling manually click Start Profile at the right corner.
 # Attribute
