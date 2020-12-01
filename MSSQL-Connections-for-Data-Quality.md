@@ -175,7 +175,7 @@ It provides a clear status for the user about overall data and its statistics of
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-31%20RULES.%20JPG.png
 ## Curate 
 user find the screen which shows the percentage of curation done to this Dataset.
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-32%20BC.%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/32.jpg
 ## Execution Logs
 user will find the screen containing a tabular column which indicates Dataset Name and the Start Time, End Time for Curate, Profiles and senses the Data, also the Duration for doing all the three process, the Status of all the process and an Action column where user can again Run the respective process of the respective Datasets.
 https://github.com/ktkumar4u/DQL/blob/main/33.jpg
