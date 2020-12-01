@@ -145,6 +145,7 @@ https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-25%20LEANING%202.%2
 It provides the overall outcomes of the data for the user to understand each statistics of the field
 # 
 ### Trending
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-26%20TRENDING.%20JPG.png
 ### Statistics, Quality statistics and Count statistics
 It shows the percentage count of the Null, Blank, Digits, Distinct, Infinite, Duplicate, Missing, Unique, Characters, White space, Special characters. There is a filter option so that users can view any attribute.
 ### Length statistics
