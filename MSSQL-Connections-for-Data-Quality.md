@@ -11,6 +11,7 @@ Window Authentication and SQL Server Authentication
 * Port
 * Password as shown on the screen.
 ![](https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20fig-1.JPG)
+# 
 After filling in the parameters and clicking the validate button, the User will find the screen as shown.
 ### Load Type  
 * Full Load defines loading of the Dataset before alteration fully from the source.
