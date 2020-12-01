@@ -138,7 +138,7 @@ https://github.com/ktkumar4u/DQL/blob/main/20.jpg
 ## Curate
 * Basic which refers to the simple rules that may involve formatting, normalization for data preparation. User can select the Basic rules by clicking the + icon such as Remove White Space Upper Case Conversion Date Curation SSN Curation Address Curation Driver License Curation Remove Escape Characters Remove Special Characters Zipcode Curation Remove Repeating Words Remove Stop Words Email Address Curation Integer Curation Diacritics Conversion Length Curation Phone Number Curation FirstName Curation Last Name Curation Location Curation.
 # 
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-21%20CURATE%201.%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/21.jpg
 * Reference Dataset it validates against a dataset to check whether the data is valid/invalid and further curate the data to know the valid values. Users can set the reference dataset in the below Dataset box.
 * Lookup Attribute defines the field that needs to be validated. Users can select the attribute in the bellow Attribute box.
 * Resultant Attribute defines the output field value if the match happens against the Lookup attribute value.
