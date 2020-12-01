@@ -172,7 +172,7 @@ It provides a percentage count for the valid and invalid patterns like, with spe
 https://github.com/ktkumar4u/DQL/blob/main/30.jpg
 ### Rules
 It provides a clear status for the user about overall data and its statistics of the attributes with Description, Status, accepted count, unaccepted count, Total count, Accept percentage, and action for the rules.
-https://github.com/ktkumar4u/DQL/blob/main/30.jpg
+https://github.com/ktkumar4u/DQL/blob/main/31.jpg
 ## Curate 
 user find the screen which shows the percentage of curation done to this Dataset.
 https://github.com/ktkumar4u/DQL/blob/main/32.jpg
