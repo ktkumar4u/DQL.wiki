@@ -42,7 +42,7 @@ Time and date of creation and any modification (Profiling and Curating) done on 
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-6%20overview%20JPG.png
 By clicking Schedule Profile at the right corner user can schedule to Profile and Curate a dataset and upon clicking the Run Profile icon user can run the profile and Curate process manually, and by clicking Delete Dataset user can delete a dataset.
 # 
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-7schedule%20profile.JPG
+https://github.com/ktkumar4u/DQL/blob/main/7777777777777.jpg
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-8%20run%20profile%20.JPG
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-9%20DELETE%20DATA.%20JPG.png
 By clicking on 
@@ -178,7 +178,7 @@ https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-31%20RULES.%20JPG.p
 user find the screen which shows the percentage of curation done to this Dataset.
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-32%20BC.%20JPG.png
 ## Execution Logs
-user will find the screen containing a tabular column which indicates Dataset Name and the Start Time, End Time for Curate, Profile and sense the Data, also the Duration for doing all the three process, the Status of all the process and an Action column where user can again Run the respective process of the respective Datasets.
+user will find the screen containing a tabular column which indicates Dataset Name and the Start Time, End Time for Curate, Profiles and senses the Data, also the Duration for doing all the three process, the Status of all the process and an Action column where user can again Run the respective process of the respective Datasets.
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-33%20Execution%20logs.%20JPG.png
 
  
