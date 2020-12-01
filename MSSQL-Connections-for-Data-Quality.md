@@ -143,7 +143,7 @@ https://github.com/ktkumar4u/DQL/blob/main/21.jpg
 * Lookup Attribute defines the field that needs to be validated. Users can select the attribute in the bellow Attribute box.
 * Resultant Attribute defines the output field value if the match happens against the Lookup attribute value.
 * Advanced is the advanced algorithm application for data preparation. This uses a variety of statistical models, Deep Learning, and ML models depending upon the data and field type. Upon clicking the + icon user will find a dropdown showing Soundex Similarity, Nysiis Similarity, Metaphone Similarity, Levenshtein Distance, JaroWinkler Distance, Trigram Similarity. Users can also set values for Data preparation.
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-22%20CURATE%201CCC.%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/22.jpg
 # 
 By clicking the grid view icon at the right corner and Curate user will the find the screen with information in the tabular column.
 
