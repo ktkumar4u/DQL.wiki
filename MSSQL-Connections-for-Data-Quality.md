@@ -132,6 +132,7 @@ https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-20%20rules%202.%20J
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-21%20CURATE%201.%20JPG.png
 # 
 By clicking the grid view icon at the right corner and Curate user will the find the screen with information in the tabular column.
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-22%20CURATE%201CCC.%20JPG.png
 ## Learning
 Shows preview of simple known values, patterns, behaviors that shall be learned over time by user interaction with various data assets. This shall be used internally by the platform to understand more about the unique data culture that shall be specific to the individual organizations. Not all learnings shall be shown here as some are inbuilt within the internal assets of the model. 
 * Accept shows User accepted valid values, patterns, behaviors, or asset definitions.
