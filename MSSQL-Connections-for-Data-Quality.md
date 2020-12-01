@@ -166,7 +166,7 @@ https://github.com/ktkumar4u/DQL/blob/main/27.jpg
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-28%20STATISTICS%20Q%26C.%20JPG.png
 ### Length statistics
 It provides the minimum, average and Maximum length of computed for the user with edit option and filter to access.
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-29%20LENGTH%20STATISTICS%20Q%26C.%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/29.jpg
 ### Pattern
 It provides a percentage count for the valid and invalid patterns like, with special characters, initial, text only, with space, and with hyphens for the user analysis. Along with the edit option and filter to access for the user.
 https://github.com/ktkumar4u/DQL/blob/main/30.jpg
