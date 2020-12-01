@@ -19,7 +19,7 @@ After filling in the parameters and clicking the validate button, the User will 
 https://github.com/ktkumar4u/DQL/blob/main/3.jpg
 In the WaterMark column, there will be a dropdown from which the user can choose, in which column the addition of data is made.
 # 
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-4%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/44.jpg
 # 
 By clicking the connect button user will find the screen showing
 # Overview 
