@@ -111,6 +111,7 @@ https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-16%20properties%202
 * Length in which user can specify the Minimum and Maximum length for Data Quality Profiling if not identified automatically by the platform.
 * Range in which user can specify the Minimum and Maximum range for Data Quality Profiling if not identified automatically by the platform.
 * Enumeration in which user can specify valid values for Data Quality Profiling if not identified automatically by the platform by clicking the + icon.
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-17%20values%201.%20JPG.png
 # 
 By clicking the grid view icon at the right corner and values user will the find the screen with information in the tabular column.
 # 
