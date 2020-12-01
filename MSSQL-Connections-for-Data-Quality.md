@@ -154,7 +154,7 @@ Shows preview of simple known values, patterns, behaviors that shall be learned 
 https://github.com/ktkumar4u/DQL/blob/main/24.jpg
 # 
 By clicking the grid view icon and learning at the right corner user will the find the screen with information in the tabular column.
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-25%20LEANING%202.%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/25.jpg
 ## profile 
 It provides the overall outcomes of the data for the user to understand each statistics of the field
 # 
