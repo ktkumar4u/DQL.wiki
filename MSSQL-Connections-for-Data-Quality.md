@@ -1,29 +1,30 @@
-To connect with the MSSQL data source, the user needs to fill in the following parameters
-# 
+To connect with the MSSQL data source, the user needs to fill in the following parameter
+
+![](https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20fig-1.JPG)
 * Authentication Type 
-# 
+
 Window Authentication and SQL Server Authentication
-# 
+
 ![](https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20fig-2.JPG)
 * Database Name
 * Username
 * Server
 * Port
 * Password as shown on the screen.
-![](https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20fig-1.JPG)
-# 
+
 After filling in the parameters and clicking the validate button, the User will find the screen as shown.
 ### Load Type  
 * Full Load defines loading of the Dataset before alteration fully from the source.
 * Incremental Load defines the dataset loaded after alteration in the Dataset.
-# 
+ 
 ![](https://github.com/ktkumar4u/DQL/blob/main/3.jpg)
-In the WaterMark column, there will be a dropdown from which the user can choose, in which column the addition of data is made.
-# 
+
+In the Water Mark column, there will be a dropdown from which the user can choose, in which column the addition of data is made.
+ 
 ![](https://github.com/ktkumar4u/DQL/blob/main/44.jpg)
-# 
+
 By clicking the connect button user will find the screen showing
-# Overview 
+#  Overview 
 * Data source Type, 
 * Dataset
 * Total Attributes in the file, 
@@ -39,16 +40,17 @@ Time and date of creation and any modification (Profiling and Curating) done on 
 * And all these three levels of users can Add or Invite users by clicking the icon at the left corner of the respective levels.
 * User Terms where users can enter their terms.
 * Platform Use which defines the level of use in Data Platform. Validate means the source will be used only for checks while Append for Data Output and Report for consolidation of Data with other sources.
-# 
+
 ![](https://github.com/ktkumar4u/DQL/blob/main/6.jpg)
+
 By clicking Schedule Profile at the right corner user can schedule to Profile and Curate a dataset and upon clicking the Run Profile icon user can run the profile and Curate process manually, and by clicking Delete Dataset user can delete a dataset.
-# 
+
 ![](https://github.com/ktkumar4u/DQL/blob/main/7777777777777.jpg)
-# 
+
 ![](https://github.com/ktkumar4u/DQL/blob/main/888888888.jpg)
-# 
+
 ![](https://github.com/ktkumar4u/DQL/blob/main/999999.jpg)
-# 
+
 By clicking on 
 # Datasets 
 user will find the below screen which shows 
@@ -60,17 +62,17 @@ user will find the below screen which shows
 * Total DQ Score
 * Impact Score 
 * Actions
-### 
+
 which include the options such as 
 * Edit
 * Schedule 
 * Profile 
-### 
+
 On clicking the icons at the right corner user can 
 * Search Dataset Name
 * Add Dataset 
 * Delete a Dataset 
-### 
+ 
 Below to this user will find a Tabular Column listing 
 * Attribute, 
 * Business Name 
