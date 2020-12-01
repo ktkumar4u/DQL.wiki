@@ -146,7 +146,7 @@ https://github.com/ktkumar4u/DQL/blob/main/21.jpg
 https://github.com/ktkumar4u/DQL/blob/main/22.jpg
 # 
 By clicking the grid view icon at the right corner and Curate user will the find the screen with information in the tabular column.
-
+https://github.com/ktkumar4u/DQL/blob/main/23.jpg
 ## Learning
 Shows preview of simple known values, patterns, behaviors that shall be learned over time by user interaction with various data assets. This shall be used internally by the platform to understand more about the unique data culture that shall be specific to the individual organizations. Not all learnings shall be shown here as some are inbuilt within the internal assets of the model. 
 * Accept shows User accepted valid values, patterns, behaviors, or asset definitions.
