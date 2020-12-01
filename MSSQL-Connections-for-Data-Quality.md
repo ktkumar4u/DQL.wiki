@@ -112,7 +112,7 @@ user will find the screen showing
 * Master which indicates ON and OFF, of the Master Data. ON if it is a master data attribute as defined in the MDM model. Details of the related MDM model and its relevant attribute should be defined if selected ON.
 * Report which can be Set to Dimension / Measure depending on the type of field. The measure is a field that is a dependent variable; that is, its value is a function of one or more dimensions while Di¬¬mension is a field that can be considered an independent variable.
 # 
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-15%20properties%201%20.%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/15.jpg
 # 
 By clicking the grid view icon at the right corner user will the find the screen with information in a tabular column.
 # 
