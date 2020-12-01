@@ -44,7 +44,7 @@ By clicking Schedule Profile at the right corner user can schedule to Profile an
 # 
 https://github.com/ktkumar4u/DQL/blob/main/7777777777777.jpg
 https://github.com/ktkumar4u/DQL/blob/main/888888888.jpg
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-9%20DELETE%20DATA.%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/999999.jpg
 By clicking on 
 # Datasets 
 user will find the below screen which shows 
