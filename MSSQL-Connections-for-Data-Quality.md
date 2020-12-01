@@ -75,7 +75,7 @@ Below to this user will find a Tabular Column listing
 * Individual DQ Scores 
 * Impact Scores.
 # 
-https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-10%20DATASET.%20JPG.png
+https://github.com/ktkumar4u/DQL/blob/main/10.jpg
 ### DQ score 
 79.2% is the percentage score of the quality of the data after profiling and curating. 
 ### Impact score 
