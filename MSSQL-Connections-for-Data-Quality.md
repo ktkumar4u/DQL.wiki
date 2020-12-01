@@ -114,6 +114,7 @@ https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-16%20properties%202
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-17%20values%201.%20JPG.png
 # 
 By clicking the grid view icon at the right corner and values user will the find the screen with information in the tabular column.
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20%20Fig%20-18%20values%202.%20JPG.png
 # 
 ## Rule
 Users can add rules to assess the data quality of a field and they allow users to verify whether the assets meet certain criteria. The rules editor allows the user to define groups of rules all under one or many. To add rules click the + icon and to search rules click on the search box after adding the rules.
