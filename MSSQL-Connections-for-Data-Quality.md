@@ -1,4 +1,5 @@
 To connect with the MSSQL data source, the user needs to fill in the following parameters
+https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20fig-1.JPG
 * Authentication Type 
 # 
 Window Authentication and SQL Server Authentication
