@@ -1,4 +1,5 @@
 To connect with the MSSQL data source, the user needs to fill in the following parameters
+# 
 https://github.com/ktkumar4u/DQL/blob/main/MSSQL%20fig-1.JPG
 * Authentication Type 
 # 
@@ -28,7 +29,7 @@ By clicking the connect button user will find the screen showing
 * Total Attributes in the file, 
 * Total record,
 * Data Size. 
-On the right corner, user can find 
+On the right corner, the user can find 
 ## Audit Logs
 Time and date of creation and any modification (Profiling and Curating) done on the dataset. 
 ## Governance
@@ -43,8 +44,11 @@ https://github.com/ktkumar4u/DQL/blob/main/6.jpg
 By clicking Schedule Profile at the right corner user can schedule to Profile and Curate a dataset and upon clicking the Run Profile icon user can run the profile and Curate process manually, and by clicking Delete Dataset user can delete a dataset.
 # 
 https://github.com/ktkumar4u/DQL/blob/main/7777777777777.jpg
+# 
 https://github.com/ktkumar4u/DQL/blob/main/888888888.jpg
+# 
 https://github.com/ktkumar4u/DQL/blob/main/999999.jpg
+# 
 By clicking on 
 # Datasets 
 user will find the below screen which shows 
@@ -84,6 +88,7 @@ https://github.com/ktkumar4u/DQL/blob/main/10.jpg
 To schedule profiling and curating click the Schedule icon at the right corner and set time, date, and month followed by clicking submit.
 #  
 https://github.com/ktkumar4u/DQL/blob/main/11.jpg 
+# 
 https://github.com/ktkumar4u/DQL/blob/main/12.jpg
 ### 
 To start profiling manually click Start Profile at the right corner.
@@ -99,7 +104,6 @@ https://github.com/ktkumar4u/DQL/blob/main/14.jpg
 * Rule
 * Curate
 * Learning.
-# 
 ## Property
 #  
 user will find the screen showing 
@@ -163,9 +167,10 @@ https://github.com/ktkumar4u/DQL/blob/main/26.jpg
 ### Statistics, Quality statistics and Count statistics
 It shows the percentage count of the Null, Blank, Digits, Distinct, Infinite, Duplicate, Missing, Unique, Characters, White space, Special characters. There is a filter option so that users can view any attribute.
 https://github.com/ktkumar4u/DQL/blob/main/27.jpg
+# 
 https://github.com/ktkumar4u/DQL/blob/main/28.jpg
 ### Length statistics
-It provides the minimum, average and Maximum length of computed for the user with edit option and filter to access.
+It provides the minimum, average and Maximum length computed for the user with an edit option and filter to access.
 https://github.com/ktkumar4u/DQL/blob/main/29.jpg
 ### Pattern
 It provides a percentage count for the valid and invalid patterns like, with special characters, initial, text only, with space, and with hyphens for the user analysis. Along with the edit option and filter to access for the user.
@@ -177,7 +182,7 @@ https://github.com/ktkumar4u/DQL/blob/main/31.jpg
 user find the screen which shows the percentage of curation done to this Dataset.
 https://github.com/ktkumar4u/DQL/blob/main/32.jpg
 ## Execution Logs
-user will find the screen containing a tabular column which indicates Dataset Name and the Start Time, End Time for Curate, Profiles and senses the Data, also the Duration for doing all the three process, the Status of all the process and an Action column where user can again Run the respective process of the respective Datasets.
+user will find the screen containing a tabular column which indicates Dataset Name and the Start Time, End Time for Curate, Profiles, and senses the Data, also the Duration for doing all the three process, the Status of all the process and an Action column where user can again Run the respective process of the respective Datasets.
 https://github.com/ktkumar4u/DQL/blob/main/33.jpg
 
  
