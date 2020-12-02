@@ -19,7 +19,6 @@ After filling in the parameters and clicking the validate button, the User will 
 ![](https://github.com/ktkumar4u/DQL/blob/main/3.jpg)
 
 In the Water Mark column, there will be a dropdown from which the user can choose, in which column the addition of data is made.
- 
 ![](https://github.com/ktkumar4u/DQL/blob/main/44.jpg)
 
 By clicking the connect button user will find the screen showing
@@ -40,7 +39,7 @@ Time and date of creation and any modification (Profiling and Curating) done on 
 * User Terms where users can enter their terms.
 * Platform Use which defines the level of use in Data Platform. Validate means the source will be used only for checks while Append for Data Output and Report for consolidation of Data with other sources.
 
-![](https://github.com/ktkumar4u/DQL/blob/main/6.jpg)
+![](https://github.com/ktkumar4u/DQL/blob/main/6.jpg
 
 By clicking Schedule Profile at the right corner user can schedule to Profile and Curate a dataset and upon clicking the Run Profile icon user can run the profile and Curate process manually, and by clicking Delete Dataset user can delete a dataset.
 
