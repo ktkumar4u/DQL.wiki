@@ -14,11 +14,13 @@ Window Authentication and SQL Server Authentication
 
 After filling in the parameters and clicking the validate button, the User will find the screen as shown.
 ### Load Type  
-* Full Load defines loading of the Dataset before alteration fully from the source.
-* Incremental Load defines the dataset loaded after alteration in the Dataset.
+* Full Load defines loading of the Dataset before alteration fully from the source
+* Incremental Load defines the dataset loaded after alteration in the Dataset
+
 ![](https://github.com/ktkumar4u/DQL/blob/main/3.jpg)
 
 In the Water Mark column, there will be a dropdown from which the user can choose, in which column the addition of data is made.
+
 ![](https://github.com/ktkumar4u/DQL/blob/main/44.jpg)
 
 By clicking the connect button user will find the screen showing
@@ -44,40 +46,38 @@ Time and date of creation and any modification (Profiling and Curating) done on 
 By clicking Schedule Profile at the right corner user can schedule to Profile and Curate a dataset and upon clicking the Run Profile icon user can run the profile and Curate process manually, and by clicking Delete Dataset user can delete a dataset.
 
 ![](https://github.com/ktkumar4u/DQL/blob/main/7777777777777.jpg)
-
 ![](https://github.com/ktkumar4u/DQL/blob/main/888888888.jpg)
-
 ![](https://github.com/ktkumar4u/DQL/blob/main/999999.jpg)
 
 By clicking on 
 ##  Datasets 
 user will find the below screen which shows 
-* Dataset
-* Total attributes 
-* Total Records
-* Upload Time 
-* Load Type
-* Total DQ Score
-* Impact Score 
-* Actions
+   * Dataset
+   * Total attributes 
+   * Total Records
+   * Upload Time 
+   * Load Type
+   * Total DQ Score
+   * Impact Score 
+   * Actions
 
-which include the options such as 
+which include options such as 
 * Edit
 * Schedule 
 * Profile 
 
 On clicking the icons at the right corner user can 
-* Search Dataset Name
-* Add Dataset 
-* Delete a Dataset 
+   * Search Dataset Name
+   * Add Dataset 
+   * Delete a Dataset 
  
 Below to this user will find a Tabular Column listing 
-* Attribute, 
-* Business Name 
-* Description 
-* Data Type
-* Individual DQ Scores 
-* Impact Scores.
+   * Attribute, 
+   * Business Name 
+   * Description 
+   * Data Type
+   * Individual DQ Scores 
+   * Impact Scores.
 
 ![](https://github.com/ktkumar4u/DQL/blob/main/10.jpg)
 ###  DQ score 
@@ -99,19 +99,17 @@ Upon clicking the attribute ID user will find the screen showing all the attribu
  
 ![](https://github.com/ktkumar4u/DQL/blob/main/14.jpg)
 ##  Properties
-* Property 
-* value
-* Rule
-* Curate
-* Learning.
+   * Property 
+   * value
+   * Rule
+   * Curate
+   * Learning.
 ###  Property
-  
-user will find the screen showing 
- 
-* Attribute Business Name which is the shortest possible clear definition of a field that clearly defines the business context.
-* Null / Blank / Unique which shows the metadata definition for field-level profiling to decide whether it can be Nullable or Blank or Unique
-* Primary Key which is a dataset attribute, or combination of columns, to uniquely identify dataset records.
-* Attribute Description which is the detailed information about the field that shall help other users of the platform understand its purpose, use, business context.
+  user will find the screen showing 
+   * Attribute Business Name which is the shortest possible clear definition of a field that clearly defines the business context.
+   * Null / Blank / Unique which shows the metadata definition for field-level profiling to decide whether it can be Nullable or Blank or Unique
+   * Primary Key which is a dataset attribute, or combination of columns, to uniquely identify dataset records.
+   * Attribute Description which is the detailed information about the field that shall help other users of the platform understand its purpose, use, business context.
 * Sensitivity Level which defines the degree of sensitivity related to indicate whether an asset contains personally identifiable information. Level 3 is Restricted, Level 2 is Private, Level is Public.
 * Master which indicates ON and OFF, of the Master Data. ON if it is a master data attribute as defined in the MDM model. Details of the related MDM model and its relevant attribute should be defined if selected ON.
 * Report which can be Set to Dimension / Measure depending on the type of field. The measure is a field that is a dependent variable; that is, its value is a function of one or more dimensions while Dimension is a field that can be considered an independent variable.
@@ -122,10 +120,10 @@ By clicking the grid view icon at the right corner user will the find the screen
  
 ![](https://github.com/ktkumar4u/DQL/blob/main/16.jpg)
 ###  Values
-* Pattern in which user can click + icon to write the expressions to create more flexible definitions for things like view filters, goals, segments, audiences, content groups, and channel groupings so as to use in profiling data quality like With Number and With Special Characters and it shows its count. 
-* Length in which user can specify the Minimum and Maximum length for Data Quality Profiling if not identified automatically by the platform.
-* Range in which user can specify the Minimum and Maximum range for Data Quality Profiling if not identified automatically by the platform.
-* Enumeration in which user can specify valid values for Data Quality Profiling if not identified automatically by the platform by clicking the + icon.
+   * Pattern in which user can click + icon to write the expressions to create more flexible definitions for things like view filters, goals, segments, audiences, content groups, and channel groupings so as to use in profiling data quality like With Number and With Special Characters and it shows its count. 
+   * Length in which user can specify the Minimum and Maximum length for Data Quality Profiling if not identified automatically by the platform.
+   * Range in which user can specify the Minimum and Maximum range for Data Quality Profiling if not identified automatically by the platform.
+   * Enumeration in which user can specify valid values for Data Quality Profiling if not identified automatically by the platform by clicking the + icon.
  
 ![](https://github.com/ktkumar4u/DQL/blob/main/17.jpg)
  
@@ -140,21 +138,21 @@ By clicking the grid view icon at the right corner and Rules user will the find 
  
 ![](https://github.com/ktkumar4u/DQL/blob/main/19.jpg)
 ###  Curate
-* Basic which refers to the simple rules that may involve formatting, normalization for data preparation. User can select the Basic rules by clicking the + icon such as Remove White Space Upper Case Conversion Date Curation SSN Curation Address Curation Driver License Curation Remove Escape Characters Remove Special Characters Zip code Curation Remove Repeating Words Remove Stop Words Email Address Curation Integer Curation Diacritics Conversion Length Curation Phone Number Curation FirstName Curation Last Name Curation Location Curation.
+   * Basic which refers to the simple rules that may involve formatting, normalization for data preparation. User can select the Basic rules by clicking the + icon such as Remove White Space Upper Case Conversion Date Curation SSN Curation Address Curation Driver License Curation Remove Escape Characters Remove Special Characters Zipcode Curation Remove Repeating Words Remove Stop Words Email Address Curation Integer Curation Diacritics Conversion Length Curation Phone Number Curation FirstName Curation Last Name Curation Location Curation.
 
 ![](https://github.com/ktkumar4u/DQL/blob/main/21.jpg)
-* Reference Dataset it validates against a dataset to check whether the data is valid/invalid and further curate the data to know the valid values. Users can set the reference dataset in the below Dataset box.
-* Lookup Attribute defines the field that needs to be validated. Users can select the attribute in the bellow Attribute box.
-* Resultant Attribute defines the output field value if the match happens against the Lookup attribute value.
-* Advanced is the advanced algorithm application for data preparation. This uses a variety of statistical models, Deep Learning, and ML models depending upon the data and field type. Upon clicking the + icon user will find a dropdown showing Soundex Similarity, Nysiis Similarity, Metaphone Similarity, Levenshtein Distance, JaroWinkler Distance, Trigram Similarity. Users can also set values for Data preparation.
+   * Reference Dataset it validates against a dataset to check whether the data is valid/invalid and further curate the data to know the valid values. Users can set the reference dataset in the below Dataset box.
+   * Lookup Attribute defines the field that needs to be validated. Users can select the attribute in the bellow Attribute box.
+   * Resultant Attribute defines the output field value if the match happens against the Lookup attribute value.
+   * Advanced is the advanced algorithm application for data preparation. This uses a variety of statistical models, Deep Learning, and ML models depending upon the data and field type. Upon clicking the + icon user will find a dropdown showing Soundex Similarity, Nysiis Similarity, Metaphone Similarity, Levenshtein Distance, JaroWinkler Distance, Trigram Similarity. Users can also set values for Data preparation.
 ![](https://github.com/ktkumar4u/DQL/blob/main/22.jpg)
  
 By clicking the grid view icon at the right corner and Curate user will the find the screen with information in the tabular column.
 ![](https://github.com/ktkumar4u/DQL/blob/main/23.jpg)
 ###  Learning
 Shows preview of simple known values, patterns, behaviors that shall be learned over time by user interaction with various data assets. This shall be used internally by the platform to understand more about the unique data culture that shall be specific to the individual organizations. Not all learnings shall be shown here as some are inbuilt within the internal assets of the model. 
-* Accept shows User accepted valid values, patterns, behaviors, or asset definitions.
-* Define shows User rejected or negated valid values, patterns, behaviors, or asset definitions.
+   * Accept shows User accepted valid values, patterns, behaviors, or asset definitions.
+   * Define shows User rejected or negated valid values, patterns, behaviors, or asset definitions.
 ![](https://github.com/ktkumar4u/DQL/blob/main/24.jpg)
  
 By clicking the grid view icon and learning at the right corner user will the find the screen with information in the tabular column.
@@ -162,23 +160,23 @@ By clicking the grid view icon and learning at the right corner user will the fi
 ###  profile 
 It provides the overall outcomes of the data for the user to understand each statistics of the field
  
-*  Trending
+   *  Trending
 ![](https://github.com/ktkumar4u/DQL/blob/main/26.jpg)
-### Statistics, Quality statistics and Count statistics
+### Statistics, Quality statistics, and Count statistics
 It shows the percentage count of the Null, Blank, Digits, Distinct, Infinite, Duplicate, Missing, Unique, Characters, White space, Special characters. There is a filter option so that users can view any attribute.
 ![](https://github.com/ktkumar4u/DQL/blob/main/27.jpg)
  
 ![](https://github.com/ktkumar4u/DQL/blob/main/28.jpg)
 
-*  Length statistics
+   *  Length statistics
 It provides the minimum, average and Maximum length computed for the user with an edit option and filter to access.
 
 ![](https://github.com/ktkumar4u/DQL/blob/main/29.jpg)
 
-*  Pattern
+   *  Pattern
 It provides a percentage count for the valid and invalid patterns like, with special characters, initial, text only, with space, and with hyphens for the user analysis. Along with the edit option and filter to access for the user.
 ![](https://github.com/ktkumar4u/DQL/blob/main/30.jpg)
-*  Rules
+   *  Rules
 It provides a clear status for the user about overall data and its statistics of the attributes with Description, Status, accepted count, unaccepted count, Total count, Accept percentage, and action for the rules.
 
 ![](https://github.com/ktkumar4u/DQL/blob/main/31.jpg)
